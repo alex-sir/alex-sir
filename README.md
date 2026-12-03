@@ -15,7 +15,3 @@ I'm an **M.S. Computer Science student at Washington State University** (expecte
 
 - [Characterizing AI-Assisted Bot Traffic in Darknet Data: Implications for ICS and IIoT Security](https://ieeexplore.ieee.org/document/11569572) — IEEE AIIoT 2026 · [Code](https://github.com/alex-sir/bot-traffic)
 - [A Software-Defined Testbed for Quantifying Deauthentication Resilience in Modern Wi-Fi Networks](https://ieeexplore.ieee.org/document/11476611) — IEEE SoutheastCon 2026 · [Code](https://github.com/alex-sir/wifi-deauthentication)
-
----
-
-[LinkedIn](https://www.linkedin.com/in/alex-carbajal) · [Email](mailto:alexcarbajal710@gmail.com)
